@@ -1,0 +1,22 @@
+{
+  "name": "tienda-boutique",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tienda boutique con catálogo MySQL y pagos mediante Stripe Checkout",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "mysql2": "^3.14.1",
+    "stripe": "^18.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
